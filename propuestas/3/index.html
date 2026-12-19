@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shotbyoriol · Proposta 3</title><meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#F2F6F7;--gold:#D4A85A;--bg:#0B1012}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-snap-type:y mandatory;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:300 16px/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}
+h1,h2,.logo{font-family:Syne,system-ui,sans-serif;font-weight:700;letter-spacing:-.01em}
+header{position:fixed;inset:0 0 auto;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:22px 32px}
+.logo{font-size:20px}.logo b{color:var(--gold)}
+.dots{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:10;display:flex;flex-direction:column;gap:12px}
+.dots a{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.4)}.dots a.on{background:var(--gold)}
+.s{position:relative;height:100svh;scroll-snap-align:start;overflow:hidden}
+.s img{position:absolute;inset:0}
+.s::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),transparent 30%,transparent 55%,rgba(0,0,0,.6))}
+.s .t{position:absolute;left:32px;right:32px;bottom:56px;z-index:2;max-width:620px}
+.s small{font-size:12px;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+.s h2{font-size:clamp(40px,6vw,84px);line-height:1;margin:6px 0 10px}
+.s h1{font-size:clamp(30px,4.2vw,56px);line-height:1.05;margin-bottom:12px}
+.s p{opacity:.9;max-width:440px}
+.lnk{display:inline-block;margin-top:16px;font-size:14px;font-weight:500;border-bottom:1px solid var(--gold);padding-bottom:2px}
+.end{display:grid;place-items:center;text-align:center;background:#0F1416}
+.end::after{display:none}
+.end h2{font-size:clamp(32px,4.4vw,60px);margin-bottom:28px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 28px;border-radius:999px;background:var(--gold);color:#0F1416;font-weight:500;margin:6px}
+.btn.o{background:none;border:1px solid rgba(255,255,255,.3);color:var(--ink)}
+@media(max-width:700px){.s .t{left:22px;right:22px;bottom:40px}.dots{right:10px}header{padding:18px 22px}}
+</style></head><body>
+<header><a class="logo" href="#s0">shotbyoriol<b>.</b></a><a href="https://wa.me/5493454340008" style="font-size:14px">WhatsApp</a></header>
+<nav class="dots" id="dots"></nav>
+<section class="s" id="s0"><img src="../../img/imoveis/hero-rooftop.jpg" alt="" style="object-position:50% 40%"><div class="t"><small>Fotografia · Bombinhas, SC</small><h1>Lugares que dão vontade de ir.</h1><p>Role para ver cada serviço.</p></div></section>
+<section class="s"><img loading="lazy" src="../../img/imoveis/hero-rooftop2.jpg" alt=""><div class="t"><small>01</small><h2>Imóveis</h2><p>Coberturas, apartamentos e casas para venda e temporada.</p><a class="lnk" href="https://wa.me/5493454340008">Pedir orçamento →</a></div></section>
+<section class="s"><img loading="lazy" src="../../img/05-hotel-jardim.jpg" alt=""><div class="t"><small>02</small><h2>Pousadas</h2><p>Quartos, áreas comuns e a vista que o hóspede vai ter.</p><a class="lnk" href="https://wa.me/5493454340008">Pedir orçamento →</a></div></section>
+<section class="s"><img loading="lazy" src="../../img/09-evento-salao.jpg" alt=""><div class="t"><small>03</small><h2>Gastronomia</h2><p>Pratos, ambiente e equipe para cardápio e redes.</p><a class="lnk" href="https://wa.me/5493454340008">Pedir orçamento →</a></div></section>
+<section class="s"><img loading="lazy" src="../../img/02-piscina-casal.jpg" alt=""><div class="t"><small>04</small><h2>Ensaios</h2><p>Casais, famílias e retratos com o litoral de fundo.</p><a class="lnk" href="https://wa.me/5493454340008">Marcar ensaio →</a></div></section>
+<section class="s"><img loading="lazy" src="../../img/15-deck-lago.jpg" alt=""><div class="t"><small>05</small><h2>Surf</h2><p>Sua sessão no mar, do line-up à onda.</p><a class="lnk" href="https://wa.me/5493454340008">Marcar sessão →</a></div></section>
+<section class="s"><img loading="lazy" src="../../img/11-excursao-salto.jpg" alt=""><div class="t"><small>06</small><h2>Passeios</h2><p>Barco, trilhas e grupos aproveitando o momento.</p><a class="lnk" href="https://wa.me/5493454340008">Pedir orçamento →</a></div></section>
+<section class="s end"><div><h2>Vamos conversar?</h2><a class="btn" href="https://wa.me/5493454340008">WhatsApp</a><a class="btn o" href="https://instagram.com/shotbyoriol">@shotbyoriol</a></div></section>
+<script>
+{const ss=[...document.querySelectorAll('.s')],d=document.getElementById('dots');
+ss.forEach((s,i)=>{s.id='s'+i;const a=document.createElement('a');a.href='#s'+i;a.setAttribute('aria-label','Seção '+(i+1));d.appendChild(a)});
+const ds=[...d.children];const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)ds.forEach((x,i)=>x.classList.toggle('on',ss[i]===e.target))}),{threshold:.6});ss.forEach(s=>io.observe(s));}
+</script>
+</body></html>
