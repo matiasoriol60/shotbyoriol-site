@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Passeios e eventos · Matías Oriol</title>
+<meta name="description" content="Matías Oriol (shotbyoriol), fotógrafo em Bombinhas, SC. Imóveis, pousadas, passeios e paisagem.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head><body style="--bgimg:url('/img/11-excursao-salto.jpg')">
+<header><div class="wrap">
+  <nav><a href="/#trabalho">Trabalho</a><a href="#contato">Contato</a><a href="https://instagram.com/shotbyoriol" target="_blank" rel="noopener">Instagram</a></nav>
+  <a class="name" href="/">Matías Oriol<small>shotbyoriol</small></a>
+  <a class="hwa" href="https://wa.me/5493454340008"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg>WhatsApp</a>
+</div></header>
+
+<main class="wrap">
+  <div class="ptitle"><h1>Passeios e eventos</h1><p>Passeios · Patagonia · 2025<br>Grupos, excursões e eventos, com gente real aproveitando.</p></div>
+  <div class="gal" id="gal"><button data-i="0"><img loading="lazy" src="/img/11-excursao-salto.jpg" alt="Passeios e eventos 1"></button><button data-i="1"><img loading="lazy" src="/img/12-excursao-grupo.jpg" alt="Passeios e eventos 2"></button><button data-i="2"><img loading="lazy" src="/img/13-grupo-hotel.jpg" alt="Passeios e eventos 3"></button><button data-i="3"><img loading="lazy" src="/img/15-deck-lago.jpg" alt="Passeios e eventos 4"></button><button data-i="4"><img loading="lazy" src="/img/14-lago-caminhada.jpg" alt="Passeios e eventos 5"></button><button data-i="5"><img loading="lazy" src="/img/08-evento-largada.jpg" alt="Passeios e eventos 6"></button><button data-i="6"><img loading="lazy" src="/img/09-evento-salao.jpg" alt="Passeios e eventos 7"></button><button data-i="7"><img loading="lazy" src="/img/10-evento-grupo.jpg" alt="Passeios e eventos 8"></button></div>
+  <div class="next"><a href="/trabalho/hotel/">← Hotel na montanha</a><a href="/">Todos os trabalhos</a><a href="/trabalho/patagonia/">Patagonia →</a></div>
+</main>
+<div class="lb" id="lb" role="dialog" aria-label="Foto ampliada"><img alt=""><button class="x" aria-label="Fechar">×</button><button class="pv" aria-label="Anterior">‹</button><button class="nx" aria-label="Próxima">›</button></div>
+<script>
+{const L=["/img/11-excursao-salto.jpg", "/img/12-excursao-grupo.jpg", "/img/13-grupo-hotel.jpg", "/img/15-deck-lago.jpg", "/img/14-lago-caminhada.jpg", "/img/08-evento-largada.jpg", "/img/09-evento-salao.jpg", "/img/10-evento-grupo.jpg"],lb=document.getElementById('lb'),im=lb.querySelector('img');let i=0;
+const show=k=>{i=(k+L.length)%L.length;im.src=L[i];lb.classList.add('on')};
+document.getElementById('gal').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.i)});
+lb.querySelector('.x').addEventListener('click',()=>lb.classList.remove('on'));
+lb.querySelector('.pv').addEventListener('click',()=>show(i-1));lb.querySelector('.nx').addEventListener('click',()=>show(i+1));
+lb.addEventListener('click',e=>{if(e.target===lb)lb.classList.remove('on')});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)});}
+</script>
+
+<section class="contact" id="contato"><div class="wrap">
+  <div><h2>Vamos fotografar seu espaço?</h2><p>Bombinhas · Porto Belo · Itapema. Respondo rápido pelo WhatsApp.</p></div>
+  <div class="links">
+    <a href="https://wa.me/5493454340008"><b>WhatsApp</b><span>+54 9 345 434-0008</span></a>
+    <a href="mailto:matiasoriol60@gmail.com"><b>E-mail</b><span>matiasoriol60@gmail.com</span></a>
+    <a href="https://instagram.com/shotbyoriol" target="_blank" rel="noopener"><b>Instagram</b><span>@shotbyoriol</span></a>
+  </div>
+</div></section>
+<footer>© 2026 Matías Oriol · shotbyoriol</footer>
+<a class="fab" href="https://wa.me/5493454340008" aria-label="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.1z"/></svg><span>WhatsApp</span></a>
+</body></html>
