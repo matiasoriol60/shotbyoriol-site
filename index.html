@@ -1,142 +1,155 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>shotbyoriol · Fotografia em Bombinhas</title>
-<meta name="description" content="shotbyoriol: fotografia para pousadas, imóveis, restaurantes e passeios em Bombinhas, Porto Belo e Itapema (SC).">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>shotbyoriol · Fotógrafo em Bombinhas</title>
+<meta name="description" content="Matias Oriol, fotógrafo em Bombinhas (SC). Imóveis, pousadas, passeios e eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0F1416;--bg2:#141B1E;--ink:#EAF2F4;--muted:#8FA3A8;--line:rgba(234,242,244,.1);--gold:#D4A85A}
+:root{--bg:#FFFFFF;--ink:#141414;--mute:#9A9A9A;--line:#E8E8E8}
 *{box-sizing:border-box;margin:0;padding:0;min-width:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:300 16px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+html{scroll-behavior:smooth;scroll-padding-top:48px}
+body{background:var(--bg);color:var(--ink);font:500 13px/1.5 "Instrument Sans",system-ui,sans-serif;text-transform:uppercase;letter-spacing:.01em;-webkit-font-smoothing:antialiased}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit;text-decoration:none}
-h1,h2,.logo{font-family:Syne,system-ui,sans-serif;font-weight:700;letter-spacing:-.01em}
-.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.pad{padding:0 20px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+header .pad{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;align-items:center;height:44px;font-weight:600}
+header .role{color:var(--mute);text-align:center}
+header nav{display:flex;gap:18px;justify-content:center}
+header nav a{color:var(--mute)}header nav a:hover{color:var(--ink)}
+header .clock{text-align:right}
 
-header{position:fixed;inset:0 0 auto 0;z-index:10;transition:background .4s}
-header.solid{background:rgba(15,20,22,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{font-size:20px}
-.logo b{color:var(--gold)}
-nav{display:flex;gap:28px;font-size:14px;font-weight:400}
-nav a{opacity:.8}
-nav a:hover{opacity:1}
+.mosaic{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:16vw;gap:8px;padding:8px 20px 0}
+.mosaic figure{border-radius:6px;overflow:hidden;background:#f2f2f2}
+.mosaic .t{grid-row:span 2}
+.lede{padding:22px 20px 0;max-width:760px;margin:0 auto;text-align:center;font-weight:600}
 
-.hero{position:relative;height:100svh;min-height:560px;overflow:hidden}
-.hero img{position:absolute;inset:0}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,20,22,.35) 0%,rgba(15,20,22,0) 35%,rgba(15,20,22,.75) 100%)}
-.hero .wrap{position:absolute;left:0;right:0;bottom:72px;z-index:2}
-.hero h1{font-size:clamp(32px,5vw,64px);line-height:1.05;max-width:640px}
-.hero p{margin-top:14px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:#D3E0E3}
+h2.big{font-size:clamp(64px,13vw,200px);line-height:.85;font-weight:700;letter-spacing:-.04em;padding:120px 20px 40px}
+table{width:calc(100% - 40px);margin:0 20px;border-collapse:collapse}
+th{color:var(--mute);font-weight:500;text-align:left;padding:10px 0;border-bottom:1px solid var(--line)}
+td{padding:10px 0;border-bottom:1px solid var(--line);font-weight:600}
+td:first-child,th:first-child{width:64px;color:var(--mute)}
+tbody tr{cursor:pointer}tbody tr:hover td{color:var(--mute)}
+th:last-child,td:last-child{text-align:right}
 
-.intro{padding:120px 0 80px;text-align:center}
-.intro p{font-size:clamp(19px,2vw,24px);max-width:640px;margin:0 auto;color:var(--ink)}
-.intro small{display:block;margin-top:18px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.proj{padding:110px 20px 0}
+.proj .hd{display:grid;grid-template-columns:64px 1fr auto;border-bottom:1px solid var(--ink);padding-bottom:10px;margin-bottom:8px;font-weight:600}
+.proj .hd span{color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.grid figure{aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#f2f2f2}
 
-.gallery{columns:3 320px;column-gap:10px;padding-bottom:40px}
-.gallery figure{break-inside:avoid;margin-bottom:10px;overflow:hidden}
-.gallery img{height:auto;transition:transform 1.4s cubic-bezier(.2,.7,.2,1),opacity .4s}
-.gallery figure:hover img{transform:scale(1.025)}
+.info{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;padding:140px 20px 0;align-items:start}
+.info figure{aspect-ratio:4/5;border-radius:6px;overflow:hidden}
+.info img{object-position:50% 15%}
+.info p{text-transform:none;font-size:20px;line-height:1.35;font-weight:500;letter-spacing:-.01em}
+.info ul{list-style:none;margin-top:28px}
+.info li{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--line)}
+.info li span{color:var(--mute)}
+.info .lbl{color:var(--mute);margin-bottom:12px}
 
-.about{padding:120px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:72px;align-items:center}
-.about figure{aspect-ratio:4/5;overflow:hidden}
-.about img{object-position:50% 15%}
-.about h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;margin-bottom:20px}
-.about p{color:var(--muted);font-size:17px;max-width:480px}
+footer{padding:120px 20px 20px}
+footer .row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-weight:600;margin-bottom:10px}
+footer .row a:hover{color:var(--mute)}
+footer .logo{font-size:12.4vw;line-height:.8;font-weight:700;letter-spacing:-.05em;white-space:nowrap}
 
-.contact{padding:110px 0 120px;text-align:center;border-top:1px solid var(--line)}
-.contact h2{font-size:clamp(30px,4.4vw,56px);line-height:1.05;margin-bottom:34px}
-.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 26px;border-radius:999px;font-size:15px;font-weight:500;border:1px solid var(--line)}
-.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--bg)}
-.btn:hover{opacity:.85}
-footer{padding:28px 0 40px;font-size:13px;color:var(--muted);text-align:center}
-
-.rv{opacity:0;transform:translateY(18px);transition:opacity 1s ease,transform 1s ease}
-.rv.on{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.gallery img{transition:none}}
-@media(max-width:760px){
-  nav a:not(:last-child){display:none}
-  .hero .wrap{bottom:48px}
-  .intro{padding:80px 0 56px}
-  .gallery{column-gap:6px}.gallery figure{margin-bottom:6px}
-  .about{grid-template-columns:minmax(0,1fr);gap:32px;padding:80px 0}
-  .contact{padding:80px 0}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}.rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media(max-width:820px){
+  header .pad{grid-template-columns:1fr auto}header .role,header .clock{display:none}
+  .mosaic{grid-template-columns:repeat(3,1fr);grid-auto-rows:32vw}.mosaic .x{display:none}
+  .grid{grid-template-columns:1fr 1fr}
+  .info{grid-template-columns:1fr}
+  td:nth-child(3),th:nth-child(3){display:none}
 }
-</style>
-</head>
-<body>
+</style></head><body>
 
-<header id="top">
-  <div class="wrap">
-    <a class="logo" href="#">shotbyoriol<b>.</b></a>
-    <nav><a href="#portfolio">Portfólio</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
-  </div>
-</header>
+<header><div class="pad">
+  <a href="#">SHOTBYORIOL</a>
+  <span class="role">Fotógrafo em Bombinhas</span>
+  <nav><a href="#trabalhos">Trabalhos</a><a href="#info">Info</a><a href="#contato">Contato</a></nav>
+  <span class="clock">Bombinhas <span id="clk"></span></span>
+</div></header>
 
-<section class="hero">
-  <img src="img/01-hotel-piscina.jpg" alt="Hotel com piscina de borda infinita e montanhas">
-  <div class="wrap">
-    <h1>Lugares que dão vontade de ir.</h1>
-    <p>Fotografia · Bombinhas, SC</p>
+<section class="mosaic">
+  <figure class="t"><img src="img/imoveis/01.jpg" alt="Piscina na cobertura com vista para o mar"></figure>
+  <figure><img src="img/04-hotel-fachada.jpg" alt="Fachada de hotel"></figure>
+  <figure class="t"><img src="img/11-excursao-salto.jpg" alt="Grupo pulando com montanhas"></figure>
+  <figure><img src="img/imoveis/06.jpg" alt="Área gourmet"></figure>
+  <figure class="t x"><img src="img/imoveis/08.jpg" alt="Piscina com vista para a cidade"></figure>
+  <figure class="x"><img src="img/09-evento-salao.jpg" alt="Salão de evento"></figure>
+  <figure><img src="img/03-piscina-vista.jpg" alt="Piscina com vista para o lago"></figure>
+  <figure><img src="img/imoveis/05.jpg" alt="Sala externa com sofás"></figure>
+  <figure class="x"><img src="img/15-deck-lago.jpg" alt="Família no deck"></figure>
+</section>
+<p class="lede">Fotografo imóveis, pousadas, passeios e eventos em Bombinhas, Porto Belo e Itapema, com luz natural.</p>
+
+<h2 class="big rv" id="trabalhos">TRABALHOS</h2>
+<table class="rv">
+  <thead><tr><th>Nº</th><th>Projeto</th><th>Categoria</th><th>Fotos</th></tr></thead>
+  <tbody>
+    <tr data-go="p1"><td>001</td><td>Cobertura com piscina</td><td>Imóveis</td><td>07</td></tr>
+    <tr data-go="p2"><td>002</td><td>Rooftop com vista</td><td>Imóveis</td><td>03</td></tr>
+    <tr data-go="p3"><td>003</td><td>Hotel na montanha</td><td>Pousadas</td><td>08</td></tr>
+    <tr data-go="p4"><td>004</td><td>Passeios em grupo</td><td>Passeios</td><td>05</td></tr>
+    <tr data-go="p5"><td>005</td><td>Encontro de clássicos</td><td>Eventos</td><td>03</td></tr>
+  </tbody>
+</table>
+
+<section class="proj" id="p1"><div class="hd rv"><span>001</span>Cobertura com piscina<span>Imóveis · Bombinhas</span></div>
+<div class="grid">
+  <figure class="rv"><img loading="lazy" src="img/imoveis/01.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/imoveis/02.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/imoveis/03.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/imoveis/04.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/imoveis/05.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/imoveis/06.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/imoveis/07.jpg" alt=""></figure>
+</div></section>
+
+<section class="proj" id="p2"><div class="hd rv"><span>002</span>Rooftop com vista<span>Imóveis · Bombinhas</span></div>
+<div class="grid">
+  <figure class="rv"><img loading="lazy" src="img/imoveis/08.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/imoveis/09.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/imoveis/10.jpg" alt=""></figure>
+</div></section>
+
+<section class="proj" id="p3"><div class="hd rv"><span>003</span>Hotel na montanha<span>Pousadas</span></div>
+<div class="grid">
+  <figure class="rv"><img loading="lazy" src="img/04-hotel-fachada.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/05-hotel-jardim.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/01-hotel-piscina.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/03-piscina-vista.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/02-piscina-casal.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/16-hospedes-chale.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/06-classico-hotel.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/07-classico-entrada.jpg" alt=""></figure>
+</div></section>
+
+<section class="proj" id="p4"><div class="hd rv"><span>004</span>Passeios em grupo<span>Passeios</span></div>
+<div class="grid">
+  <figure class="rv"><img loading="lazy" src="img/11-excursao-salto.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/12-excursao-grupo.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/13-grupo-hotel.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/15-deck-lago.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/14-lago-caminhada.jpg" alt=""></figure>
+</div></section>
+
+<section class="proj" id="p5"><div class="hd rv"><span>005</span>Encontro de clássicos<span>Eventos</span></div>
+<div class="grid">
+  <figure class="rv"><img loading="lazy" src="img/08-evento-largada.jpg" alt=""></figure><figure class="rv"><img loading="lazy" src="img/09-evento-salao.jpg" alt=""></figure>
+  <figure class="rv"><img loading="lazy" src="img/10-evento-grupo.jpg" alt=""></figure>
+</div></section>
+
+<section class="info" id="info">
+  <figure class="rv"><img loading="lazy" src="img/17-fotografo-v2.jpg" alt="Matias Oriol"></figure>
+  <div class="rv"><div class="lbl">Info</div><p>Sou o Matias, fotógrafo em Bombinhas. Fotografo espaços e experiências para que as pessoas queiram estar lá.</p></div>
+  <div class="rv" id="contato"><div class="lbl">Serviços</div>
+    <ul style="margin-top:0"><li>Imóveis<span>Venda e temporada</span></li><li>Pousadas e hotéis<span>Booking · Airbnb · site</span></li><li>Passeios<span>Grupos e excursões</span></li><li>Eventos<span>Cobertura completa</span></li></ul>
+    <ul><li><a href="https://wa.me/5493454340008">WhatsApp</a><span>Mandar mensagem →</span></li><li><a href="https://instagram.com/shotbyoriol">Instagram</a><span>@shotbyoriol</span></li><li><a href="mailto:matiasoriol60@gmail.com">E-mail</a><span>matiasoriol60@gmail.com</span></li></ul>
   </div>
 </section>
 
-<section class="intro" id="portfolio">
-  <div class="wrap rv">
-    <p>Fotos para pousadas, imóveis, restaurantes e passeios, com luz natural e cuidado em cada quadro.</p>
-    <small>Bombinhas · Porto Belo · Itapema</small>
-  </div>
-</section>
-
-<div class="wrap gallery">
-  <figure class="rv"><img loading="lazy" src="img/04-hotel-fachada.jpg" alt="Fachada de hotel em madeira e pedra"></figure>
-  <figure class="rv"><img loading="lazy" src="img/02-piscina-casal.jpg" alt="Casal na piscina de borda infinita"></figure>
-  <figure class="rv"><img loading="lazy" src="img/11-excursao-salto.jpg" alt="Grupo pulando com montanhas ao fundo"></figure>
-  <figure class="rv"><img loading="lazy" src="img/05-hotel-jardim.jpg" alt="Hotel visto do jardim"></figure>
-  <figure class="rv"><img loading="lazy" src="img/15-deck-lago.jpg" alt="Família no deck à beira da água"></figure>
-  <figure class="rv"><img loading="lazy" src="img/03-piscina-vista.jpg" alt="Hóspede na piscina com vista para o lago"></figure>
-  <figure class="rv"><img loading="lazy" src="img/09-evento-salao.jpg" alt="Salão de evento decorado"></figure>
-  <figure class="rv"><img loading="lazy" src="img/06-classico-hotel.jpg" alt="Carro clássico na entrada do hotel"></figure>
-  <figure class="rv"><img loading="lazy" src="img/14-lago-caminhada.jpg" alt="Família caminhando à beira do lago"></figure>
-  <figure class="rv"><img loading="lazy" src="img/12-excursao-grupo.jpg" alt="Grupo celebrando em passeio"></figure>
-  <figure class="rv"><img loading="lazy" src="img/16-hospedes-chale.jpg" alt="Hóspedes em frente ao chalé"></figure>
-  <figure class="rv"><img loading="lazy" src="img/10-evento-grupo.jpg" alt="Convidados em evento de gala"></figure>
-</div>
-
-<section class="wrap about" id="sobre">
-  <figure class="rv"><img loading="lazy" src="img/17-fotografo-v2.jpg" alt="Matias Oriol com a câmera"></figure>
-  <div class="rv">
-    <h2>Oi, eu sou o Matias.</h2>
-    <p>Fotógrafo em Bombinhas. Ajudo negócios da região a mostrar o melhor que têm: o espaço, a comida, o mar e as pessoas.</p>
-  </div>
-</section>
-
-<section class="contact" id="contato">
-  <div class="wrap rv">
-    <h2>Vamos criar algo juntos<span style="color:var(--gold)">.</span></h2>
-    <div class="btns">
-      <a class="btn gold" href="mailto:matiasoriol60@gmail.com?subject=Or%C3%A7amento%20de%20fotografia">Pedir orçamento</a>
-      <a class="btn" href="https://instagram.com/shotbyoriol" target="_blank" rel="noopener">@shotbyoriol</a>
-    </div>
-  </div>
-</section>
-
-<footer>© 2026 shotbyoriol · Matias Oriol</footer>
+<footer>
+  <div class="row"><a href="https://wa.me/5493454340008">WhatsApp</a><a href="https://instagram.com/shotbyoriol">Instagram</a><span>Bombinhas · Porto Belo · Itapema</span><a href="#">Voltar ao topo ↑</a></div>
+  <div class="logo">SHOTBYORIOL</div>
+</footer>
 
 <script>
 {
+const c=document.getElementById('clk');const t=()=>c.textContent=new Date().toLocaleTimeString('pt-BR',{timeZone:'America/Sao_Paulo',hour:'2-digit',minute:'2-digit'});t();setInterval(t,30000);
+document.querySelectorAll('tr[data-go]').forEach(r=>r.addEventListener('click',()=>document.getElementById(r.dataset.go).scrollIntoView()));
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const h=document.getElementById('top');
-const f=()=>h.classList.toggle('solid',scrollY>window.innerHeight*.6);
-addEventListener('scroll',f,{passive:true});f();
 }
 </script>
-</body>
-</html>
+</body></html>
